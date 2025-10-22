@@ -1,0 +1,9 @@
+QWidget { color: #1e2335; background-color: #f5f8ff; font-family: 'Segoe UI', Arial; font-size: 14px; }
+QFrame#Glass { background: rgba(255,255,255,0.6); border: 1px solid rgba(255,255,255,0.3); border-radius: 16px; }
+QPushButton { background: #3b5bfd; color: white; border: none; border-radius: 12px; padding: 10px 16px; }
+QPushButton:hover { background: #2a46d4; }
+QLineEdit, QTextEdit { background: white; border: 1px solid #dbe1ff; border-radius: 12px; padding: 10px; }
+QWidget[dark="true"] { background-color: #0e1426; color: #e7ecff; }
+QWidget[dark="true"] QFrame#Glass { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); }
+QWidget[dark="true"] QLineEdit, QWidget[dark="true"] QTextEdit { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); color: #e7ecff; }
+QWidget[dark="true"] QPushButton { background: #5b7cfe; } QWidget[dark="true"] QPushButton:hover { background: #6b88ff; }
